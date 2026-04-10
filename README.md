@@ -1,16 +1,22 @@
-## Hi there 👋
+## 👋 Hi there, I am Lin Htet Zaw 
 
-<!--
-**Alterlin-web/Alterlin-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Junior Programmer | Aspiring AI Programmer
+I am a passionate developer focused on building intelligent systems. Currently, I am bridging the gap between full-stack development and **Artificial Intelligence**.
+---
+## 🛠 Tech Stack
+- **Languages & Frameworks:** JavaScript (ES6+), Node.js, React
+- **Databases:** MySQL, PostgreSQL, MongoDB
+- **Learning & Research:** AI & Machine Learning Architectures
+---
+## 🎯 Career Goals
+- 🤖 Transitioning into a specialized **AI Programmer** role.
+- 📖 Deep-diving into **AI/ML research** and implementation.
+- 💻 Building scalable applications that integrate intelligent logic.
+---
+## 📚 Beyond Coding
+When I'm not writing code, I'm usually:
+- 📖 **Reading** tech journals and documentation.
+- 🔍 Conducting **Research** on emerging AI trends.
+---
+### 📫 Connect with me:
+![LinkedIn](https://www.linkedin.com/in/lin-htet-zaw-25211a17a/)
