@@ -19,4 +19,4 @@ When I'm not writing code, I'm usually:
 - 🔍 Conducting **Research** on emerging AI trends.
 ---
 ### 📫 Connect with me:
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/lin-htet-zaw-25211a17a/)
+https://www.linkedin.com/in/lin-htet-zaw-25211a17a
