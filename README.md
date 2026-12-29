@@ -19,5 +19,5 @@ When I'm not writing code, I'm usually:
 - 🔍 Conducting **Research** on emerging AI trends.
 ---
 ### 📫 Connect with me:
-https://alterlin-web.github.io/Portfolio/
-https://www.linkedin.com/in/lin-htet-zaw-25211a17a
+- https://alterlin-web.github.io/Portfolio/
+- https://www.linkedin.com/in/lin-htet-zaw-25211a17a
